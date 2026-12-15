@@ -1,0 +1,58 @@
+{
+  "overall_accuracy": 0.8132025328156776,
+  "mean_iou": 0.5162435919030329,
+  "macro_f1": 0.6064024411921577,
+  "classes": {
+    "chord": {
+      "precision": 0.830453171300025,
+      "recall": 0.9224450732356857,
+      "f1": 0.8740352599549345,
+      "iou": 0.7762545565325182,
+      "support": 240320
+    },
+    "web": {
+      "precision": 0.9999214200960247,
+      "recall": 0.7126400089605734,
+      "f1": 0.8321850506345256,
+      "iou": 0.7126001008008064,
+      "support": 178560
+    },
+    "cross-brace": {
+      "precision": 0.07679127725856698,
+      "recall": 0.21372832369942196,
+      "f1": 0.11298701298701298,
+      "iou": 0.05987611837577426,
+      "support": 13840
+    }
+  },
+  "confusion_matrix": [
+    [
+      221682,
+      10,
+      18628
+    ],
+    [
+      34377,
+      127249,
+      16934
+    ],
+    [
+      10882,
+      0,
+      2958
+    ]
+  ],
+  "input": "Tuesday presentation\\Final 3.0\\Input\\Warren-External-Checker\\Warren-labeled-xyz.txt",
+  "points": 432720,
+  "evaluated_points": 432720,
+  "split": {
+    "strategy": "external-labeled-checker",
+    "points": 432720
+  },
+  "model_feature_version": "cfst-geometric-v1",
+  "model_class_names": [
+    "chord",
+    "web",
+    "cross-brace"
+  ]
+}

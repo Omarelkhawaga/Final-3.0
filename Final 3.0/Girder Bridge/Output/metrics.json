@@ -1,0 +1,376 @@
+{
+  "overall_accuracy": 0.926675,
+  "mean_iou": 0.716303049784532,
+  "macro_f1": 0.8152888876515859,
+  "classes": {
+    "girder": {
+      "precision": 0.770907380081692,
+      "recall": 0.90121,
+      "f1": 0.8309816622676087,
+      "iou": 0.7108371489531201,
+      "support": 200000
+    },
+    "deck": {
+      "precision": 0.7503186156504007,
+      "recall": 0.52986,
+      "f1": 0.6211067999859335,
+      "iou": 0.45043865614798695,
+      "support": 100000
+    },
+    "pier": {
+      "precision": 0.9969377940903739,
+      "recall": 0.9906385714285715,
+      "f1": 0.9937782007012154,
+      "iou": 0.9876333442524888,
+      "support": 700000
+    }
+  },
+  "confusion_matrix": [
+    [
+      180242,
+      17628,
+      2130
+    ],
+    [
+      47014,
+      52986,
+      0
+    ],
+    [
+      6549,
+      4,
+      693447
+    ]
+  ],
+  "bridges": [
+    "c-bridge5",
+    "s-bridge1"
+  ],
+  "sampling_max_points_per_file": 100000,
+  "feature_names": [
+    "x",
+    "y",
+    "z",
+    "normalized_height",
+    "normal_x",
+    "normal_y",
+    "normal_z",
+    "linearity",
+    "planarity",
+    "scattering",
+    "verticality",
+    "omnivariance",
+    "neighbor_radius",
+    "local_z_range"
+  ],
+  "training_bridges": [
+    "c-bridge1",
+    "c-bridge2",
+    "c-bridge3",
+    "c-bridge4"
+  ],
+  "training_protocol": [
+    {
+      "bridge": "c-bridge1",
+      "files": [
+        {
+          "file": "girder_2.txt",
+          "source_points": 1661244,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_3.txt",
+          "source_points": 10031374,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "pier_2.txt",
+          "source_points": 572762,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_3.txt",
+          "source_points": 2227900,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_4.txt",
+          "source_points": 4327117,
+          "used_points": 100000,
+          "label": "pier"
+        }
+      ]
+    },
+    {
+      "bridge": "c-bridge2",
+      "files": [
+        {
+          "file": "deck_1.txt",
+          "source_points": 18042973,
+          "used_points": 100000,
+          "label": "deck"
+        },
+        {
+          "file": "girder_1.txt",
+          "source_points": 80222191,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "pier_1.txt",
+          "source_points": 343880,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_2.txt",
+          "source_points": 1178539,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_3.txt",
+          "source_points": 513280,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_4.txt",
+          "source_points": 455593,
+          "used_points": 100000,
+          "label": "pier"
+        }
+      ]
+    },
+    {
+      "bridge": "c-bridge3",
+      "files": [
+        {
+          "file": "girder_1.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_2.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_3.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_4.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_5.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_6.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_7.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_8.txt",
+          "source_points": 337200,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "pier_1.txt",
+          "source_points": 27300,
+          "used_points": 27300,
+          "label": "pier"
+        },
+        {
+          "file": "pier_2.txt",
+          "source_points": 27300,
+          "used_points": 27300,
+          "label": "pier"
+        },
+        {
+          "file": "pier_3.txt",
+          "source_points": 27300,
+          "used_points": 27300,
+          "label": "pier"
+        }
+      ]
+    },
+    {
+      "bridge": "c-bridge4",
+      "files": [
+        {
+          "file": "deck_1.txt",
+          "source_points": 2095681,
+          "used_points": 100000,
+          "label": "deck"
+        },
+        {
+          "file": "girder_1.txt",
+          "source_points": 652743,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_2.txt",
+          "source_points": 1177500,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "girder_3.txt",
+          "source_points": 1228845,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "pier_1.txt",
+          "source_points": 66755,
+          "used_points": 66755,
+          "label": "pier"
+        },
+        {
+          "file": "pier_2.txt",
+          "source_points": 68103,
+          "used_points": 68103,
+          "label": "pier"
+        },
+        {
+          "file": "pier_3.txt",
+          "source_points": 71336,
+          "used_points": 71336,
+          "label": "pier"
+        },
+        {
+          "file": "pier_4.txt",
+          "source_points": 62753,
+          "used_points": 62753,
+          "label": "pier"
+        },
+        {
+          "file": "pier_5.txt",
+          "source_points": 56370,
+          "used_points": 56370,
+          "label": "pier"
+        },
+        {
+          "file": "pier_6.txt",
+          "source_points": 51457,
+          "used_points": 51457,
+          "label": "pier"
+        },
+        {
+          "file": "pier_7.txt",
+          "source_points": 66962,
+          "used_points": 66962,
+          "label": "pier"
+        },
+        {
+          "file": "pier_8.txt",
+          "source_points": 72971,
+          "used_points": 72971,
+          "label": "pier"
+        },
+        {
+          "file": "pier_9.txt",
+          "source_points": 62972,
+          "used_points": 62972,
+          "label": "pier"
+        }
+      ]
+    }
+  ],
+  "validation_protocol": [
+    {
+      "bridge": "c-bridge5",
+      "files": [
+        {
+          "file": "deck_1.txt",
+          "source_points": 9370921,
+          "used_points": 100000,
+          "label": "deck"
+        },
+        {
+          "file": "girder_1.txt",
+          "source_points": 28279239,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "pier_1.txt",
+          "source_points": 812263,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_2.txt",
+          "source_points": 896647,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_3.txt",
+          "source_points": 660068,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_4.txt",
+          "source_points": 1076144,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_5.txt",
+          "source_points": 279842,
+          "used_points": 100000,
+          "label": "pier"
+        },
+        {
+          "file": "pier_6.txt",
+          "source_points": 308388,
+          "used_points": 100000,
+          "label": "pier"
+        }
+      ]
+    },
+    {
+      "bridge": "s-bridge1",
+      "files": [
+        {
+          "file": "girder_1.txt",
+          "source_points": 8466298,
+          "used_points": 100000,
+          "label": "girder"
+        },
+        {
+          "file": "pier_1.txt",
+          "source_points": 183840,
+          "used_points": 100000,
+          "label": "pier"
+        }
+      ]
+    }
+  ]
+}

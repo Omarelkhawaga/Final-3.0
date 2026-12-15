@@ -1,0 +1,62 @@
+{
+  "overall_accuracy": 0.9516788357869105,
+  "mean_iou": 0.8647545186386904,
+  "macro_f1": 0.9264018363974014,
+  "classes": {
+    "chord": {
+      "precision": 0.9808890621830653,
+      "recall": 0.9570104938486811,
+      "f1": 0.9688026635733508,
+      "iou": 0.939492984854372,
+      "support": 975238
+    },
+    "web": {
+      "precision": 0.8737468710693782,
+      "recall": 0.9814134194062786,
+      "f1": 0.9244558638239,
+      "iou": 0.8595238751527514,
+      "support": 285959
+    },
+    "cross-brace": {
+      "precision": 0.9285642553476383,
+      "recall": 0.8470699606070785,
+      "f1": 0.8859469817949537,
+      "iou": 0.7952466959089476,
+      "support": 130988
+    }
+  },
+  "confusion_matrix": [
+    [
+      933313,
+      33636,
+      8289
+    ],
+    [
+      5068,
+      280644,
+      247
+    ],
+    [
+      13116,
+      6916,
+      110956
+    ]
+  ],
+  "input": "Tuesday presentation\\Final 3.0\\Input\\Original-CFST\\ground_truth_labeled.txt",
+  "points": 5763993,
+  "evaluated_points": 1392185,
+  "split": {
+    "strategy": "longest-axis-holdout",
+    "axis": "Y",
+    "cut": 3.194580078125,
+    "gap_metres": 0.05,
+    "train_points": 4280208,
+    "test_points": 1392185
+  },
+  "model_feature_version": "cfst-geometric-v1",
+  "model_class_names": [
+    "chord",
+    "web",
+    "cross-brace"
+  ]
+}
